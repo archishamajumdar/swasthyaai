@@ -121,8 +121,7 @@ SwasthyaAI Twin+ is an AI-powered healthcare intelligence platform designed to m
 
 ---
 
-## 📸 Demo (Optional)
-_Add screenshots or demo video link here_
+
 
 ---
 
